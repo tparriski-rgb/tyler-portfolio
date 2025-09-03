@@ -9,23 +9,24 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "clsx": "latest",
+    "gray-matter": "latest",
     "next": "latest",
+    "next-mdx-remote": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "gray-matter": "latest",
-    "remark-gfm": "latest",
-    "rehype-slug": "latest",
     "rehype-autolink-headings": "latest",
-    "next-mdx-remote": "latest",
-    "zod": "latest",
-    "clsx": "latest"
+    "rehype-slug": "latest",
+    "remark-gfm": "latest",
+    "zod": "latest"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "@types/node": "latest",
+    "@types/react": "latest",
     "autoprefixer": "latest",
     "postcss": "latest",
     "tailwindcss": "latest",
-    "typescript": "latest",
-    "@types/node": "latest",
-    "@types/react": "latest"
+    "typescript": "latest"
   }
 }
