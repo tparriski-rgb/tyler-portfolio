@@ -1,0 +1,31 @@
+{
+  "name": "tyler-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "gray-matter": "latest",
+    "remark-gfm": "latest",
+    "rehype-slug": "latest",
+    "rehype-autolink-headings": "latest",
+    "next-mdx-remote": "latest",
+    "zod": "latest",
+    "clsx": "latest"
+  },
+  "devDependencies": {
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest"
+  }
+}
